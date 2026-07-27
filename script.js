@@ -2,10 +2,12 @@ function openLetter() {
 
     const intro = document.getElementById("intro");
     const loading = document.getElementById("loading");
+    const envelope = document.querySelector(".envelope");
     const letter = document.getElementById("letter");
     const flap = document.querySelector(".flap");
-
-    /* باز شدن درِ پاکت */
+    const openButton = document.getElementById("openButton");
+    
+      openButton.disabled = true;
 
     flap.style.transform = "rotateX(180deg)";
 
