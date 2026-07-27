@@ -431,36 +431,31 @@ button:active{
 
     position:absolute;
 
-    top:-14px;
+    top:18px;
+    right:24px;
 
-    right:28px;
-
-    width:46px;
-
-    height:46px;
+    width:48px;
+    height:48px;
 
     border-radius:50%;
 
     background:radial-gradient(
         circle,
-        #f8d8df 0%,
-        #e9aebf 100%
+        #f8d7df 0%,
+        #e7a9bc 100%
     );
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    color:white;
-
-    font-size:18px;
 
     border:2px solid rgba(255,255,255,.55);
 
     box-shadow:
         0 6px 16px rgba(0,0,0,.12);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:18px;
 
     user-select:none;
 
