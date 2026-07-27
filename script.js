@@ -1,70 +1,64 @@
-function openLetter(){
+function openLetter() {
 
-    document.querySelector(".intro").style.display="none";
+    const intro = document.getElementById("intro");
+    const loading = document.getElementById("loading");
+    const letter = document.getElementById("letter");
 
-    let loading = document.getElementById("loading");
+    intro.style.display = "none";
 
-    loading.style.display="flex";
-    loading.style.opacity="1";
+    loading.style.display = "flex";
 
-let stars = document.querySelectorAll(".stars span");
+    loading.style.opacity = "1";
 
-stars.forEach(star => {
+    const stars = document.querySelectorAll(".stars span");
 
-    star.style.animation = "none";
+    stars.forEach(star => {
 
-    star.offsetHeight;
-    star.style.animation = null;
+        star.style.animation = "none";
 
-});
-  
-    setTimeout(function(){
+        star.offsetWidth;
 
-        loading.style.opacity="0";
+        star.style.animation = "";
 
+    });
 
-        setTimeout(function(){
+    setTimeout(() => {
 
-            loading.style.display="none";
+        loading.style.opacity = "0";
 
+        setTimeout(() => {
 
-            let letter = document.getElementById("letter");
+            loading.style.display = "none";
 
-            letter.style.display="block";
+            letter.style.display = "block";
 
-
-            setTimeout(function(){
+            setTimeout(() => {
 
                 letter.classList.add("show");
 
-            },100);
+            }, 50);
 
+        }, 500);
 
-        },800);
-
-
-    },4000);
+    }, 2500);
 
 }
 
 
 
-function goBack(){
+function goBack() {
 
-    let letter = document.getElementById("letter");
-
+    const intro = document.getElementById("intro");
+    const letter = document.getElementById("letter");
 
     letter.classList.remove("show");
 
+    setTimeout(() => {
 
-    setTimeout(function(){
+        letter.style.display = "none";
 
-        letter.style.display="none";
+        intro.style.display = "block";
 
-
-        document.querySelector(".intro").style.display="block";
-
-
-    },1200);
+    }, 1000);
 
 }
