@@ -8,6 +8,8 @@ function openLetter() {
 
     openButton.disabled = true;
 
+    /* باز شدن پاکت */
+
     flap.style.transform = "rotateX(180deg)";
 
     setTimeout(() => {
@@ -17,30 +19,39 @@ function openLetter() {
         loading.style.display = "flex";
         loading.style.opacity = "1";
 
-        // ستاره‌ها کامل پر می‌شن + مکث کوتاه
+        /* ⭐ ستاره‌ها کامل پر می‌شوند */
+
         setTimeout(() => {
 
-            // محو شدن لودینگ
-            loading.style.transition = "opacity .6s ease";
-            loading.style.opacity = "0";
+            /* ⏸ مکث کوتاه */
 
             setTimeout(() => {
 
-                loading.style.display = "none";
+                /* 🌫 محو شدن صفحه لود */
 
-                letter.style.display = "block";
+                loading.style.opacity = "0";
 
-                requestAnimationFrame(() => {
+                setTimeout(() => {
 
-                    letter.classList.add("show");
+                    loading.style.display = "none";
 
-                });
+                    /* 📜 ظاهر شدن نامه */
 
-            }, 600);
+                    letter.style.display = "block";
 
-        }, 4300);
+                    requestAnimationFrame(() => {
 
-    }, 400);
+                        letter.classList.add("show");
+
+                    });
+
+                }, 800);
+
+            }, 500);
+
+        }, 3500);
+
+    }, 500);
 
 }
 
@@ -65,6 +76,6 @@ function goBack() {
 
         openButton.disabled = false;
 
-    }, 1000);
+    }, 1200);
 
 }
