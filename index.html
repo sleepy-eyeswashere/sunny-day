@@ -8,14 +8,20 @@
 
     <title>A Letter Left in the Sun</title>
 
+
+    <!-- Fonts -->
+
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
-   
+
+
+    <!-- CSS -->
+
     <link rel="stylesheet" href="style.css">
 
 </head>
 
-<body>
 
+<body>
 
 
     <!-- Loading Screen -->
@@ -36,17 +42,16 @@
 
 
 
-
-
-    <div class="container">
+    <main class="container">
 
 
 
-        <!-- Intro Page -->
+        <!-- First Page -->
 
         <section class="intro" id="intro">
 
 
+            <!-- Envelope -->
 
             <div class="mail-icon">
 
@@ -54,15 +59,19 @@
 
                     <div class="flap"></div>
 
+
                     <div class="seal">
                         ಄
                     </div>
+
 
                 </div>
 
             </div>
 
 
+
+            <!-- Title -->
 
             <h1>
                 A Letter Left in the Sun
@@ -76,7 +85,11 @@
 
 
 
-            <button id="openButton" onclick="openLetter()">
+
+            <button 
+                id="openButton"
+                onclick="openLetter()"
+                aria-label="Open letter">
 
                 open
 
@@ -90,14 +103,17 @@
 
 
 
-
-        <!-- Letter -->
+        <!-- Letter Page -->
 
         <section class="letter" id="letter">
 
 
 
-            <div class="letter-seal">
+            <!-- Wax Seal -->
+
+            <div 
+                class="letter-seal"
+                aria-hidden="true">
 
                 ♡
 
@@ -105,10 +121,10 @@
 
 
 
+
+
             <h2>
-
                 To My Blueberrypie
-
             </h2>
 
 
@@ -123,90 +139,147 @@
 
 
 
+            <!-- Letter Text -->
+
             <div class="letter-text">
+
 
                 under the blue sky together.
 
                 <br><br>
 
+
                 maybe on another night,
                 under the trees,
                 far away from everything,
 
+
                 we'd speak quietly—
+
 
                 neither about the past
                 nor the future,
 
+
                 just about the present,
+
 
                 just about being.
 
+
                 <br><br>
+
+
 
                 I was there beside you,
 
+
                 without expectations,
+
 
                 without complaints.
 
+
+
                 <br><br>
+
+
 
                 just with your favourite cake,
 
+
                 the candles I placed on it,
+
 
                 and a gentle smile.
 
+
+
                 <br><br>
+
+
 
                 happy birthday,
 
+
                 my blueberrypie.
 
+
+
                 <br><br>
+
+
 
                 I hope this year
                 will be gentle with you.
 
+
                 filled with quiet mornings,
+
 
                 soft skies,
 
+
                 peaceful afternoons,
 
+
                 beautiful memories,
+
 
                 and little moments
                 that make your heart feel at home.
 
+
+
                 <br><br>
 
+
+
                 thank you
+
+
                 for every laugh,
 
+
                 every conversation,
+
 
                 every ordinary day
                 that somehow became
                 one of my favourite memories.
 
+
+
             </div>
 
- 
-          <div class="signature">
-  
-    from your vanilla
-
-</div>
 
 
+
+
+
+            <!-- Signature -->
+
+            <div class="signature">
+
+                from your vanilla
+
+            </div>
+
+
+
+
+
+
+            <!-- Back Button -->
 
             <button
                 class="back"
-                onclick="goBack()">
+                onclick="goBack()"
+                aria-label="Go back">
+
 
                 ← back
+
 
             </button>
 
@@ -216,11 +289,17 @@
 
 
 
-    </div>
+    </main>
 
 
+
+
+
+
+    <!-- JavaScript -->
 
     <script src="script.js"></script>
+
 
 </body>
 
