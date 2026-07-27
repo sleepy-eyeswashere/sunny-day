@@ -403,9 +403,9 @@ button:active{
     transform:translateY(25px);
 
     transition:
-        opacity 1.2s ease,
-        transform 1.2s ease,
-        filter 1.2s ease;
+        opacity 1.4s ease,
+        transform 1.4s ease,
+        filter 1.4s ease;
 
 }
 
