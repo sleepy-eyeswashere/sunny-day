@@ -6,50 +6,55 @@ function openLetter() {
     const flap = document.querySelector(".flap");
     const openButton = document.getElementById("openButton");
 
+
     openButton.disabled = true;
 
-    /* باز شدن پاکت */
+
+    // Open envelope
 
     flap.style.transform = "rotateX(180deg)";
 
+
+
     setTimeout(() => {
+
 
         intro.style.display = "none";
 
-        loading.style.display = "flex";
-        loading.style.opacity = "1";
 
-        /* ⭐ ستاره‌ها کامل پر می‌شوند */
+        loading.style.display = "flex";
+
 
         setTimeout(() => {
 
-            /* ⏸ مکث کوتاه */
+
+            loading.style.opacity = "0";
+
+
 
             setTimeout(() => {
 
-                /* 🌫 محو شدن صفحه لود */
 
-                loading.style.opacity = "0";
+                loading.style.display = "none";
 
-                setTimeout(() => {
 
-                    loading.style.display = "none";
+                letter.style.display = "block";
 
-                    /* 📜 ظاهر شدن نامه */
 
-                    letter.style.display = "block";
+                requestAnimationFrame(() => {
 
-                    requestAnimationFrame(() => {
+                    letter.classList.add("show");
 
-                        letter.classList.add("show");
+                });
 
-                    });
 
-                }, 800);
+            }, 800);
 
-            }, 500);
 
-        }, 3500);
+
+        }, 4000);
+
+
 
     }, 500);
 
@@ -57,25 +62,40 @@ function openLetter() {
 
 
 
+
+
+
 function goBack() {
+
 
     const intro = document.getElementById("intro");
     const letter = document.getElementById("letter");
     const flap = document.querySelector(".flap");
     const openButton = document.getElementById("openButton");
 
+
+
     letter.classList.remove("show");
+
+
 
     setTimeout(() => {
 
+
         letter.style.display = "none";
+
 
         intro.style.display = "block";
 
+
         flap.style.transform = "rotateX(0deg)";
+
 
         openButton.disabled = false;
 
-    }, 1200);
+
+
+    },1200);
+
 
 }
