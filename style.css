@@ -1,8 +1,16 @@
+/* ------------------------------
+   Reset
+------------------------------ */
+
 *{
+
     margin:0;
     padding:0;
     box-sizing:border-box;
+
 }
+
+
 
 body{
 
@@ -14,6 +22,7 @@ body{
 
     align-items:center;
 
+
     background:linear-gradient(
         180deg,
         #c6dae9,
@@ -21,11 +30,14 @@ body{
         #edf6fb
     );
 
-    font-family:"Cormorant Garamond",serif;
 
-    overflow:hidden;
+    font-family:"Cormorant Garamond", serif;
+
+
+    overflow-x:hidden;
 
 }
+
 
 
 
@@ -43,19 +55,28 @@ body{
 
 
 
-/* ---------------- Intro ---------------- */
+
+/* ------------------------------
+   Intro Page
+------------------------------ */
+
 
 .intro{
 
     text-align:center;
 
+
     background:rgba(255,255,255,.55);
+
 
     backdrop-filter:blur(10px);
 
+
     padding:45px 65px;
 
+
     border-radius:22px;
+
 
     box-shadow:
     0 20px 45px rgba(80,120,150,.12);
@@ -64,7 +85,13 @@ body{
 
 
 
-/* ---------------- Envelope ---------------- */
+
+
+
+/* ------------------------------
+   Envelope
+------------------------------ */
+
 
 .mail-icon{
 
@@ -72,9 +99,12 @@ body{
 
     justify-content:center;
 
+
     margin-bottom:28px;
 
 }
+
+
 
 
 
@@ -82,22 +112,30 @@ body{
 
     position:relative;
 
+
     width:95px;
 
     height:66px;
 
+
     background:white;
+
 
     border:1.5px solid #bfd3e1;
 
+
     border-radius:7px;
+
 
     box-shadow:
     0 8px 18px rgba(80,120,150,.12);
 
+
     transition:.35s;
 
 }
+
+
 
 
 
@@ -111,15 +149,25 @@ body{
 
 
 
+
+
 .flap{
 
     position:absolute;
 
+
     inset:0;
+
 
     background:#eef7fc;
 
-    clip-path:polygon(0 0,100% 0,50% 58%);
+
+    clip-path:polygon(
+        0 0,
+        100% 0,
+        50% 58%
+    );
+
 
     border-bottom:1px solid #d6e5ef;
 
@@ -127,21 +175,30 @@ body{
 
 
 
+
+
+
 .seal{
 
     position:absolute;
 
+
     left:50%;
+
 
     top:23px;
 
+
     transform:translateX(-50%);
+
 
     width:24px;
 
     height:24px;
 
+
     border-radius:50%;
+
 
     background:
     radial-gradient(
@@ -150,17 +207,24 @@ body{
         #e7b1c4
     );
 
+
     display:flex;
+
 
     justify-content:center;
 
+
     align-items:center;
+
 
     color:white;
 
+
     font-size:13px;
 
+
     font-weight:bold;
+
 
     box-shadow:
     0 2px 8px rgba(0,0,0,.12);
@@ -169,15 +233,24 @@ body{
 
 
 
-/* ---------------- Intro Text ---------------- */
+
+
+
+/* ------------------------------
+   Intro Text
+------------------------------ */
+
 
 h1{
 
     color:#6e8ca5;
 
+
     font-size:39px;
 
+
     font-weight:500;
+
 
     margin-bottom:10px;
 
@@ -185,13 +258,17 @@ h1{
 
 
 
+
 .tagline{
 
     color:#8da9bf;
 
+
     font-size:18px;
 
+
     letter-spacing:.4px;
+
 
     margin-bottom:28px;
 
@@ -199,25 +276,43 @@ h1{
 
 
 
-button{
+
+
+
+/* ------------------------------
+   Buttons
+------------------------------ */
+
+
+.intro button{
+
 
     margin-top:20px;
 
+
     padding:11px 36px;
+
 
     border-radius:40px;
 
+
     border:1px solid #bfd2e0;
+
 
     background:rgba(255,255,255,.55);
 
+
     backdrop-filter:blur(8px);
+
 
     color:#5f7f96;
 
+
     font-size:16px;
 
+
     cursor:pointer;
+
 
     transition:.35s;
 
@@ -225,18 +320,25 @@ button{
 
 
 
+
+
 button:hover{
+
 
     background:#eef6fb;
 
+
     color:#5d7990;
 
+
     transform:translateY(-2px);
+
 
     box-shadow:
     0 10px 22px rgba(110,145,175,.18);
 
 }
+
 
 
 
@@ -248,23 +350,36 @@ button:active{
 
 
 
-/* ---------------- Loading ---------------- */
+
+
+
+/* ------------------------------
+   Loading Screen
+------------------------------ */
+
 
 .loading{
 
     display:none;
 
+
     position:fixed;
+
 
     inset:0;
 
+
     background:rgba(210,226,238,.45);
+
 
     backdrop-filter:blur(8px);
 
+
     justify-content:center;
 
+
     align-items:center;
+
 
     z-index:50;
 
@@ -272,9 +387,12 @@ button:active{
 
 
 
+
+
 .stars{
 
     display:flex;
+
 
     gap:15px;
 
@@ -282,15 +400,21 @@ button:active{
 
 
 
+
+
 .stars span{
 
     font-size:30px;
 
+
     color:#d2e2ef;
+
 
     animation:fillStar 2s forwards;
 
 }
+
+
 
 
 
@@ -301,13 +425,11 @@ button:active{
 }
 
 
-
 .stars span:nth-child(2){
 
     animation-delay:.35s;
 
 }
-
 
 
 .stars span:nth-child(3){
@@ -317,13 +439,11 @@ button:active{
 }
 
 
-
 .stars span:nth-child(4){
 
     animation-delay:.95s;
 
 }
-
 
 
 .stars span:nth-child(5){
@@ -334,11 +454,15 @@ button:active{
 
 
 
+
+
 @keyframes fillStar{
+
 
     0%{
 
         color:#d2e2ef;
+
 
         transform:
         scale(.8)
@@ -346,9 +470,13 @@ button:active{
 
     }
 
+
+
     60%{
 
+
         color:#f4d88b;
+
 
         transform:
         scale(1.25)
@@ -356,9 +484,13 @@ button:active{
 
     }
 
+
+
     100%{
 
+
         color:#f4d88b;
+
 
         transform:
         scale(1);
@@ -367,57 +499,88 @@ button:active{
 
 }
 
-/* ---------------- Letter ---------------- */
+/* ------------------------------
+   Letter
+------------------------------ */
+
 
 .letter{
 
     display:none;
 
+
     position:relative;
+
 
     width:460px;
 
+
     max-width:88vw;
+
 
     max-height:82vh;
 
+
     overflow-y:auto;
+
 
     margin:40px;
 
+
     padding:52px 46px 42px;
+
+
 
     background:#fffdf9;
 
+
     border:1.5px solid #c9d9e4;
+
 
     border-radius:20px;
 
+
+
     box-shadow:
-        0 18px 45px rgba(80,120,150,.16);
+    0 18px 45px rgba(80,120,150,.16);
+
+
 
     opacity:0;
 
+
     filter:blur(8px);
+
 
     transform:translateY(25px);
 
+
+
     transition:
+
         opacity 1.4s ease,
+
         transform 1.4s ease,
+
         filter 1.4s ease;
 
 }
 
 
 
+
+
 .letter.show{
+
 
     display:block;
 
+
     opacity:1;
 
+
     filter:blur(0);
+
 
     transform:translateY(0);
 
@@ -425,78 +588,133 @@ button:active{
 
 
 
-/* ---------------- Wax Seal ---------------- */
+
+
+
+
+/* ------------------------------
+   Wax Seal
+------------------------------ */
+
 
 .letter-seal{
 
+
     position:absolute;
 
+
     top:22px;
+
+
     right:22px;
 
+
+
     width:48px;
+
+
     height:48px;
+
+
 
     border-radius:50%;
 
-    background:radial-gradient(
+
+
+    background:
+    radial-gradient(
         circle,
         #f8d7df 0%,
         #e7a9bc 100%
     );
 
+
+
     border:2px solid rgba(255,255,255,.55);
 
+
+
     box-shadow:
-        0 6px 16px rgba(0,0,0,.12);
+    0 6px 16px rgba(0,0,0,.12);
+
+
 
     display:flex;
+
+
     justify-content:center;
+
+
     align-items:center;
 
+
+
     color:white;
+
+
     font-size:18px;
+
+
 
     user-select:none;
 
 }
 
 
+
+
+
+/* Seal animation */
+
+
 .letter.show .letter-seal{
 
-    animation:seal .8s ease;
+
+    animation:tinySeal .55s ease;
 
 }
 
 
 
-@keyframes seal{
+
+
+@keyframes tinySeal{
+
 
     0%{
 
+
         transform:
-        scale(.6)
-        rotate(-20deg);
+        scale(.8)
+        rotate(-8deg);
+
 
         opacity:0;
 
     }
 
-    70%{
+
+
+    60%{
+
 
         transform:
         scale(1.08)
-        rotate(5deg);
+        rotate(3deg);
+
+
+        opacity:1;
 
     }
 
+
+
     100%{
+
 
         transform:
         scale(1)
         rotate(0);
-
-        opacity:1;
 
     }
 
@@ -504,15 +722,27 @@ button:active{
 
 
 
-/* ---------------- Title ---------------- */
+
+
+
+
+
+/* ------------------------------
+   Letter Title
+------------------------------ */
+
 
 .letter h2{
 
+
     color:#5f7d93;
+
 
     font-size:30px;
 
+
     font-weight:500;
+
 
     margin-bottom:4px;
 
@@ -520,34 +750,60 @@ button:active{
 
 
 
-/* ---------------- Subtitle ---------------- */
+
+
+
+
+/* ------------------------------
+   Subtitle
+------------------------------ */
+
 
 .subtitle{
 
-    font-family:'Parisienne',cursive;
+
+    font-family:'Parisienne', cursive;
+
 
     font-size:34px;
 
+
     color:#8eaec3;
+
+
 
     margin-top:2px;
 
+
     margin-bottom:22px;
+
 
     letter-spacing:.2px;
 
 }
 
 
-/* ---------------- Text ---------------- */
+
+
+
+
+
+/* ------------------------------
+   Letter Text
+------------------------------ */
+
 
 .letter-text{
 
+
     color:#667f92;
+
 
     font-size:18px;
 
+
     line-height:2;
+
 
     letter-spacing:.2px;
 
@@ -555,36 +811,64 @@ button:active{
 
 
 
-/* ---------------- Signature ---------------- */
+
+
+
+
+/* ------------------------------
+   Signature
+------------------------------ */
+
 
 .signature{
 
+
     margin-top:38px;
 
-    font-family:'Parisienne',cursive;
+
+    font-family:'Parisienne', cursive;
+
 
     font-size:28px;
 
+
     color:#8eaec3;
+
 
     line-height:1.2;
 
 }
 
 
-/* ---------------- Back Button ---------------- */
+
+
+
+
+
+/* ------------------------------
+   Back Button
+------------------------------ */
+
 
 .back{
 
+
     margin-top:34px;
+
 
     background:transparent;
 
+
     color:#5c7a8f;
+
 
     border:1px solid #bfd1de;
 
+
+
     padding:9px 24px;
+
+
 
     border-radius:30px;
 
@@ -592,7 +876,10 @@ button:active{
 
 
 
+
+
 .back:hover{
+
 
     background:#eef6fb;
 
@@ -600,9 +887,17 @@ button:active{
 
 
 
-/* ---------------- Scroll ---------------- */
+
+
+
+
+/* ------------------------------
+   Scrollbar
+------------------------------ */
+
 
 .letter::-webkit-scrollbar{
+
 
     width:7px;
 
@@ -610,7 +905,10 @@ button:active{
 
 
 
+
+
 .letter::-webkit-scrollbar-track{
+
 
     background:transparent;
 
@@ -618,9 +916,13 @@ button:active{
 
 
 
+
+
 .letter::-webkit-scrollbar-thumb{
 
+
     background:#cad9e4;
+
 
     border-radius:20px;
 
@@ -628,41 +930,122 @@ button:active{
 
 
 
+
+
 .letter::-webkit-scrollbar-thumb:hover{
+
 
     background:#b8cddb;
 
 }
 
 
-@keyframes tinySeal{
 
-    0%{
 
-        transform:scale(.8) rotate(-8deg);
 
-        opacity:0;
 
-    }
 
-    60%{
 
-        transform:scale(1.08) rotate(3deg);
+/* ------------------------------
+   Mobile Responsive
+------------------------------ */
 
-        opacity:1;
 
-    }
+@media(max-width:600px){
 
-    100%{
 
-        transform:scale(1) rotate(0);
+
+    .intro{
+
+
+        padding:35px 25px;
 
     }
 
-}
 
-.letter.show .letter-seal{
 
-    animation:tinySeal .55s ease;
+
+
+    h1{
+
+
+        font-size:30px;
+
+    }
+
+
+
+
+
+    .letter{
+
+
+        width:90vw;
+
+
+        margin:20px;
+
+
+        padding:45px 28px 35px;
+
+
+        max-height:85vh;
+
+    }
+
+
+
+
+
+    .letter h2{
+
+
+        font-size:25px;
+
+    }
+
+
+
+
+
+    .subtitle{
+
+
+        font-size:30px;
+
+    }
+
+
+
+
+
+    .letter-text{
+
+
+        font-size:16px;
+
+    }
+
+
+
+
+
+    .letter-seal{
+
+
+        width:42px;
+
+
+        height:42px;
+
+
+        top:18px;
+
+
+        right:18px;
+
+    }
+
+
 
 }
