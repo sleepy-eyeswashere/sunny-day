@@ -640,3 +640,36 @@ button:active{
     background:#b8cddb;
 
 }
+
+
+@keyframes tinySeal{
+
+    0%{
+
+        transform:scale(.8) rotate(-8deg);
+
+        opacity:0;
+
+    }
+
+    60%{
+
+        transform:scale(1.08) rotate(3deg);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:scale(1) rotate(0);
+
+    }
+
+}
+
+.letter.show .letter-seal{
+
+    animation:tinySeal .55s ease;
+
+}
