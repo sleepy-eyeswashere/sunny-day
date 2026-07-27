@@ -3,79 +3,35 @@ function openLetter() {
     const intro = document.getElementById("intro");
     const loading = document.getElementById("loading");
     const letter = document.getElementById("letter");
-    const envelope = document.querySelector(".envelope");
     const flap = document.querySelector(".flap");
-    const openButton = document.getElementById("openButton");
 
-    openButton.disabled = true;
+    /* باز شدن درِ پاکت */
 
-    /* پاکت باز می‌شود */
-
-    flap.style.transition = ".45s ease";
-    flap.style.transformOrigin = "top";
     flap.style.transform = "rotateX(180deg)";
-
-    envelope.style.transform =
-        "translateY(-4px) rotate(-2deg)";
-
-
 
     setTimeout(() => {
 
-        intro.style.opacity = "0";
+        intro.style.display = "none";
+
+        loading.style.display = "flex";
 
         setTimeout(() => {
 
-            intro.style.display = "none";
+            loading.style.display = "none";
 
-            loading.style.display = "flex";
-            loading.style.opacity = "1";
-
-            /* ریست انیمیشن ستاره‌ها */
-
-            const stars =
-                document.querySelectorAll(".stars span");
-
-            stars.forEach(star => {
-
-                star.style.animation = "none";
-
-                star.offsetHeight;
-
-                star.style.animation = "";
-
-            });
-
-
-            /* بعد از لود */
+            letter.style.display = "block";
 
             setTimeout(() => {
 
-                loading.style.opacity = "0";
+                letter.classList.add("show");
 
-                setTimeout(() => {
+            }, 30);
 
-                    loading.style.display = "none";
+        }, 2300);
 
-                    letter.style.display = "block";
-
-                    requestAnimationFrame(() => {
-
-                        letter.classList.add("show");
-
-                    });
-
-                }, 450);
-
-            }, 2300);
-
-        }, 350);
-
-    }, 450);
+    }, 400);
 
 }
-
-
 
 
 
@@ -84,8 +40,6 @@ function goBack() {
     const intro = document.getElementById("intro");
     const letter = document.getElementById("letter");
     const flap = document.querySelector(".flap");
-    const envelope = document.querySelector(".envelope");
-    const openButton = document.getElementById("openButton");
 
     letter.classList.remove("show");
 
@@ -95,17 +49,8 @@ function goBack() {
 
         intro.style.display = "block";
 
-        requestAnimationFrame(() => {
-
-            intro.style.opacity = "1";
-
-        });
-
         flap.style.transform = "rotateX(0deg)";
-        envelope.style.transform = "";
 
-        openButton.disabled = false;
-
-    }, 900);
+    }, 1000);
 
 }
