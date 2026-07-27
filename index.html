@@ -3,59 +3,28 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>A Little Letter</title>
+    <title>A Little Letter</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
-
 <body>
 
-<div class="container">
-
-
-    <!-- صفحه ورود -->
-
-    <div class="intro" id="intro">
-
-        <div class="icon">
-            ✉️
-        </div>
-
-
-        <h1>
-            A Little Letter
-        </h1>
-
-
-        <p>
-            "the prettiest day"
-        </p>
-
-
-        <button onclick="openLetter()">
-            open
-        </button>
-
-    </div>
-
-
-
-    <!-- ستاره های زمان باز شدن -->
+    <!-- Loading -->
 
     <div class="loading" id="loading">
 
         <div class="stars">
 
-            <span>☆</span>
-            <span>☆</span>
-            <span>☆</span>
-            <span>☆</span>
-            <span>☆</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
+            <span>★</span>
 
         </div>
 
@@ -63,92 +32,104 @@
 
 
 
+    <div class="container">
 
-    <!-- نامه اصلی -->
+        <!-- Intro Page -->
 
-    <div class="letter" id="letter">
+        <div class="intro" id="intro">
 
+            <div class="icon">
+                ✉
+            </div>
 
-        <h2>
-            To My Blueberrypie &lt;3
-        </h2>
+            <h1>
+                A Little Letter
+            </h1>
 
+            <p class="tagline">
+                the prettiest day
+            </p>
 
-        <div class="subtitle">
-            "here with you"
+            <button onclick="openLetter()">
+                open
+            </button>
+
         </div>
 
 
 
-        <p>
+        <!-- Letter -->
 
-            under the blue sky together.
+        <div class="letter" id="letter">
 
-            <br><br>
+            <div class="letter-seal">
+                ♡
+            </div>
 
+            <h2>
+                To My Blueberrypie
+            </h2>
 
-            maybe on another night,
-            under the trees,
-            far away from everything,
+            <div class="subtitle">
+                here with you
+            </div>
 
-            we’d speak quietly—
-            neither about the past nor the future,
-            just about the present,
-            just about being.
+            <div class="letter-text">
 
+                under the blue sky together.
 
-            <br><br>
+                <br><br>
 
+                maybe on another night,
+                under the trees,
+                far away from everything,
 
-            I was there, beside you,
-            without expectations,
-            without complaints.
+                we'd speak quietly—
+                neither about the past nor the future,
+                just about the present,
+                just about being.
 
-            <br><br>
+                <br><br>
 
+                I was there, beside you,
+                without expectations,
+                without complaints.
 
-            just with your favorite cake,
-            the candles I placed on it,
-            and a gentle smile.
+                <br><br>
 
+                just with your favorite cake,
+                the candles I placed on it,
+                and a gentle smile.
 
-            <br><br>
+                <br><br>
 
+                happy birthday, my blueberrypie.
 
-            happy birthday my blueberrypie.
+                <br><br>
 
+                I hope this year of yours
+                will be a gentle one—
+                filled with peace,
+                little joys,
+                quiet mornings,
+                and everything your heart
+                has been waiting for.
 
-            <br><br>
+            </div>
 
+            <div class="signature">
+                — from your vanilla
+            </div>
 
-            I hope this year of yours will be a good one—
-            filled with peace and success.
+            <button class="back" onclick="goBack()">
+                ← back
+            </button>
 
-
-        </p>
-
-
-
-        <div class="signature">
-            from your vanilla
         </div>
-
-
-
-        <button class="back" onclick="goBack()">
-            back
-        </button>
-
 
     </div>
 
-
-</div>
-
-
-
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
 
 </body>
 
