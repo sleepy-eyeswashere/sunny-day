@@ -564,29 +564,18 @@ button:active{
 
 .signature{
 
-    margin-top:40px;
-
-    font-family:"Great Vibes",cursive;
-
-    font-size:36px;
-
-    color:#8aa9bf;
-
-}
-
-.signature-name{
-
-    display:block;
-
-    margin-top:2px;
+    margin-top:38px;
 
     font-family:'Parisienne',cursive;
 
-    font-size:40px;
+    font-size:28px;
 
     color:#8eaec3;
 
+    line-height:1.2;
+
 }
+
 
 /* ---------------- Back Button ---------------- */
 
