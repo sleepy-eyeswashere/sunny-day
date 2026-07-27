@@ -3,46 +3,79 @@ function openLetter() {
     const intro = document.getElementById("intro");
     const loading = document.getElementById("loading");
     const letter = document.getElementById("letter");
+    const envelope = document.querySelector(".envelope");
+    const flap = document.querySelector(".flap");
+    const openButton = document.getElementById("openButton");
 
-    intro.style.display = "none";
+    openButton.disabled = true;
 
-    loading.style.display = "flex";
+    /* پاکت باز می‌شود */
 
-    loading.style.opacity = "1";
+    flap.style.transition = ".45s ease";
+    flap.style.transformOrigin = "top";
+    flap.style.transform = "rotateX(180deg)";
 
-    const stars = document.querySelectorAll(".stars span");
+    envelope.style.transform =
+        "translateY(-4px) rotate(-2deg)";
 
-    stars.forEach(star => {
 
-        star.style.animation = "none";
-
-        star.offsetWidth;
-
-        star.style.animation = "";
-
-    });
 
     setTimeout(() => {
 
-        loading.style.opacity = "0";
+        intro.style.opacity = "0";
 
         setTimeout(() => {
 
-            loading.style.display = "none";
+            intro.style.display = "none";
 
-            letter.style.display = "block";
+            loading.style.display = "flex";
+            loading.style.opacity = "1";
+
+            /* ریست انیمیشن ستاره‌ها */
+
+            const stars =
+                document.querySelectorAll(".stars span");
+
+            stars.forEach(star => {
+
+                star.style.animation = "none";
+
+                star.offsetHeight;
+
+                star.style.animation = "";
+
+            });
+
+
+            /* بعد از لود */
 
             setTimeout(() => {
 
-                letter.classList.add("show");
+                loading.style.opacity = "0";
 
-            }, 50);
+                setTimeout(() => {
 
-        }, 500);
+                    loading.style.display = "none";
 
-    }, 2500);
+                    letter.style.display = "block";
+
+                    requestAnimationFrame(() => {
+
+                        letter.classList.add("show");
+
+                    });
+
+                }, 450);
+
+            }, 2300);
+
+        }, 350);
+
+    }, 450);
 
 }
+
+
 
 
 
@@ -50,6 +83,9 @@ function goBack() {
 
     const intro = document.getElementById("intro");
     const letter = document.getElementById("letter");
+    const flap = document.querySelector(".flap");
+    const envelope = document.querySelector(".envelope");
+    const openButton = document.getElementById("openButton");
 
     letter.classList.remove("show");
 
@@ -59,6 +95,17 @@ function goBack() {
 
         intro.style.display = "block";
 
-    }, 1000);
+        requestAnimationFrame(() => {
+
+            intro.style.opacity = "1";
+
+        });
+
+        flap.style.transform = "rotateX(0deg)";
+        envelope.style.transform = "";
+
+        openButton.disabled = false;
+
+    }, 900);
 
 }
